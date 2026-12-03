@@ -1,7 +1,7 @@
 # Layers of Fear (2023) — Trainer v1.0.0
 
 Trainer solo externe pour **Layers of Fear (2023)** (Steam 1946700, Unreal Engine 5.2.1).
-Un seul exécutable : `dist\LoFTrainer.exe`. Aucun fichier à importer, aucune installation de Cheat Engine.
+Un seul exécutable : `dist\LayersOfFearTrainer.exe`. Aucun fichier à importer, aucune installation de Cheat Engine.
 
 ## Utilisation
 
@@ -51,7 +51,7 @@ Quand un cheat est désactivé, les valeurs d'origine sont restaurées : variabl
 - Le manifeste est signé ECDSA P-256 et le fichier est contrôlé par SHA-256.
 - Remplacement de l'EXE avec contrôle de santé et retour arrière automatique en cas d'échec.
 - Canal par défaut : `https://github.com/JbOfficiel/LayersOfFearTrainer/releases/latest/download/update.json` (modifiable dans les paramètres).
-- Publier une version : `tools\ReleaseTool` signe `update.json` avec la clé privée stockée dans `%APPDATA%\LoFTrainer-Release\keys\`. **Ne jamais partager cette clé.**
+- Publier une version : `tools\ReleaseTool` signe `update.json` avec la clé privée stockée dans `%APPDATA%\LayersOfFearTrainer-Release\keys\`. **Ne jamais partager cette clé.**
 
 ## Plantages du jeu
 
@@ -59,7 +59,7 @@ Les plantages observés pendant le développement sont des `GPUCrash` : « Strea
 
 ## Fichiers
 
-- Paramètres et journal : `%APPDATA%\LoFTrainer\` (`trainer.log`).
-- Sources : `src\Trainer.Core` (moteur, cheats) et `src\LoFTrainer` (interface WPF).
+- Paramètres et journal : `%APPDATA%\LayersOfFearTrainer\` (`trainer.log`).
+- Sources : `src\Trainer.Core` (moteur, cheats) et `src\LayersOfFearTrainer` (interface WPF).
 - Outils d'analyse : `tools\UEDump`, `tools\*.py`.
-- Rebuild : `dotnet publish src\LoFTrainer -c Release -o dist`.
+- Rebuild : `dotnet publish src\LayersOfFearTrainer -c Release -o dist`.
