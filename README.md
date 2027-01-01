@@ -1,4 +1,4 @@
-# Layers of Fear (2023) — Trainer v1.0.0
+# Layers of Fear (2023) — Trainer v1.0.1
 
 Trainer solo externe pour **Layers of Fear (2023)** (Steam 1946700, Unreal Engine 5.2.1).
 Un seul exécutable : `dist\LayersOfFearTrainer.exe`. Aucun fichier à importer, aucune installation de Cheat Engine.
@@ -28,7 +28,7 @@ Tout est résolu **au lancement, dans le processus du jeu** : réflexion Unreal 
 | Ennemis figés | Dilatation temporelle propre à l'acteur (`CustomTimeDilation`) quasi nulle, appliquée à l'Épouse (`LWifeEnemy`) et à Mai (`LOF2MaiCharacter`) **actifs**, et à leur contrôleur. Les ennemis ne disparaissent pas. Le cheat se relâche automatiquement pendant les séquences scriptées pour ne pas bloquer l'histoire. | Partout où l'Épouse ou Mai sont actives |
 | Lanterne illimitée | Jauge `FuelAlpha` du `LightGun` remise à plein, et la variable du jeu `lof.debug.LightGunFuelConsumptionEnabled` coupée quand toutes les lumières présentes sont couvertes. Plus de surchauffe, donc plus d'extinction forcée. | Histoires avec lanterne (Peintre, Épouse) — la lampe de l'Écrivain n'a pas de limite dans le jeu |
 | Lampe torche illimitée | Même mécanisme, appliqué aux lampes torches (`bp_LightGun_Daughter_C`, `LOF2LightGun`). | Fille, Acteur |
-| Immunité au délire | Le niveau du `LDeliriumManagerComponent` est ramené à son plancher : l'attaque de délire ne se déclenche jamais. | Histoires avec délire |
+| Immunité au délire | Le niveau du `LDeliriumManagerComponent` est ramené à son plancher : l'attaque de délire ne se déclenche jamais. | Épouse |
 
 Quand un cheat est désactivé, les valeurs d'origine sont restaurées : variables du jeu, drapeau d'immortalité et dilatation temporelle. Le carburant et le délire ne sont pas « rendus » : la jauge est simplement laissée au niveau atteint et le jeu reprend sa logique normale.
 
@@ -43,7 +43,7 @@ Quand un cheat est désactivé, les valeurs d'origine sont restaurées : variabl
 
 - ✅ Résolution des 5 sites natifs sur la build Steam 16329825 (SHA-256 `65b6f721…767b`), recoupée avec le désassemblage.
 - ✅ Écriture puis restauration des variables du jeu vérifiées sur le processus réel (test automatisé : 1 → 0 → 1).
-- ⚠️ **Les effets en partie n'ont pas encore été observés en jouant** : l'interface affiche « NON VÉRIFIÉ EN JEU » tant qu'un test en jeu n'a pas été fait. Merci de tester chaque histoire et de signaler tout problème.
+- ✅ **Effets en jeu** : confirmés par le retour d'un joueur qui a terminé le jeu. Il s'agit d'un retour global, pas d'un test chronométré cheat par cheat. L'interface affiche « VÉRIFIÉ EN JEU » dans les histoires où chaque mécanique existe. Merci de signaler tout problème.
 
 ## Mises à jour automatiques
 
